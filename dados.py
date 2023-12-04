@@ -3,6 +3,8 @@
 
 import random
 
+import utils.transport
+import utils.session
 valor_minimo = 1 
 valor_maximo = 6
 
